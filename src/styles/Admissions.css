@@ -1,0 +1,158 @@
+/* =====================
+   ADMISSIONS SECTION
+   ===================== */
+.admissions {
+  padding: 100px 0;
+  background: var(--primary-dark);
+  position: relative;
+  overflow: hidden;
+}
+
+.admissions::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 10% 50%, rgba(232,160,32,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 90% 20%, rgba(255,255,255,0.03) 0%, transparent 50%);
+}
+
+.admissions__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.admissions__section-label {
+  color: var(--accent-light);
+  opacity: 0.9;
+}
+
+.admissions__title {
+  color: white;
+}
+
+.admissions__content {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.8;
+  margin-bottom: 36px;
+}
+
+.admissions__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.admissions__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.admissions__step-num {
+  width: 36px;
+  height: 36px;
+  background: var(--accent);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.admissions__step-text {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.6;
+  padding-top: 6px;
+}
+
+.admissions__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: var(--accent);
+  color: white;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.admissions__cta:hover {
+  background: #c8881a;
+  border-color: #c8881a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(232, 160, 32, 0.3);
+}
+
+/* Photos grid */
+.admissions__photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.admissions__photo-item {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  cursor: pointer;
+  position: relative;
+  transition: var(--transition);
+}
+
+.admissions__photo-item:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 16/9;
+}
+
+.admissions__photo-item:hover {
+  transform: scale(1.02);
+}
+
+.admissions__photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.admissions__photo-placeholder {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.05);
+  border: 2px dashed rgba(255,255,255,0.2);
+  border-radius: var(--border-radius);
+  color: rgba(255,255,255,0.4);
+  font-size: 0.9rem;
+  text-align: center;
+  gap: 8px;
+}
+
+.admissions__photo-placeholder span {
+  font-size: 2.5rem;
+}
+
+@media (max-width: 900px) {
+  .admissions__inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
